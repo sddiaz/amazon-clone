@@ -11,7 +11,7 @@ import {
   Scroll,
   Shirt,
   ShoppingBag,
-  Video,
+  User,
 } from "lucide-react";
 import NavButton from "../../Shared/NavButton";
 
@@ -31,8 +31,8 @@ const BottomBar = () => {
         Wish List
       </NavButton>
       <NavButton link="https://www.linkedin.com/in/santiagoddiaz/">
-        <Video />
-        Prime Video
+        <User />
+        About Me
       </NavButton>
       <NavButton disabled>
         <Cpu />

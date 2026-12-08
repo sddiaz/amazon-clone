@@ -4,10 +4,12 @@ import ProviderWrapper from "./provider";
 import Navbar from "./components/Isolated/Navbar/Navbar";
 import FirebaseInitializer from "@/lib/firebase/initializer";
 import Footer from "./components/Isolated/Footer/Footer";
+import DemoBanner from "./components/Shared/DemoBanner";
+import { BRAND_NAME } from "./brand";
 
 export const metadata: Metadata = {
-  title: "Amazon Clone",
-  description: "Santiago's Amazon Clone using JAMstack",
+  title: BRAND_NAME,
+  description: "A portfolio demo store. Not a real shop and not affiliated with Amazon.",
 };
 
 export default function RootLayout({
@@ -17,13 +19,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <link rel="icon" href="/apple-icon.png" />
-      </head>
       <body className="antialiased">
         <div className="min-h-screen flex flex-col">
           <ProviderWrapper>
             <FirebaseInitializer />
+            <DemoBanner />
             <Navbar />
             {children}
             <Footer />

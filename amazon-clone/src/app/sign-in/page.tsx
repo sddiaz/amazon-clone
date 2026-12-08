@@ -1,7 +1,6 @@
 "use client";
 
-import Image from "next/image";
-import AmazonLogo from "../../../public/amazon-logo-black.jpeg";
+import BrandLogo from "../components/Shared/BrandLogo";
 import Link from "next/link";
 import { useState } from "react";
 import Alert from "../components/Shared/Alert";
@@ -10,6 +9,7 @@ import { useRouter } from "next/navigation";
 import GoogleButton from "../components/Isolated/GoogleSignInButton/GoogleButton";
 import AmazonLink from "../components/Shared/AmazonLink";
 import FirebaseService from "../services/FirebaseService";
+import { BRAND_NAME } from "../brand";
 
 export default function SignIn() {
   //#region Variables
@@ -103,7 +103,9 @@ export default function SignIn() {
   return (
     <div className="bg-white min-h-screen flex flex-col items-center select-none text-black font-ember text-[13px]">
       <Link href={"/"}>
-        <Image width={100} alt="Amazon Logo" src={AmazonLogo} />
+        <span className="block mt-4">
+          <BrandLogo />
+        </span>
       </Link>
       <div className="">
         <div className="border rounded-md mt-4 p-10 w-[350px]">
@@ -111,7 +113,7 @@ export default function SignIn() {
           {notice && <div className="text-green-700 my-2">{notice}</div>}
           {!passwordFlow && (
             <>
-              <div className="font-emberThin">Email or mobile phone number</div>
+              <div className="font-emberThin">Email</div>
               <input
                 required
                 className={`my-2 border border-black rounded-md amazon-focus w-full text-black text-sm p-1 font-normal`}
@@ -189,7 +191,7 @@ export default function SignIn() {
         </div>
         <div className="flex items-center justify-center gap-2 w-full my-6 text-[12px]">
           <div className="w-full h-[1px] bg-black"></div>
-          <span className="whitespace-nowrap">New to Amazon Clone?</span>
+          <span className="whitespace-nowrap">New to {BRAND_NAME}?</span>
           <div className="w-full h-[1px] bg-black"></div>
         </div>
         <AmazonButton

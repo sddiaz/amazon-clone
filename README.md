@@ -1,8 +1,8 @@
-# Amazon Clone
+# ShopDemo
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-This project is a full-stack Amazon clone built using modern web technologies. It aims to replicate core Amazon functionalities such as user login/authenticaiton, payments, checkout, order history, some core settings, and more. 
+ShopDemo is a full-stack demo store built using modern web technologies. It covers core e-commerce functionality such as authentication, a demo checkout, order history and account settings. It is a portfolio project: not a real shop, and not affiliated with Amazon.
 
 ## Demo & Design
 
@@ -55,7 +55,7 @@ No environment variables are required. The Firebase web config is in `src/lib/fi
 
 ### Deploying
 
-Before hosting this publicly, replace the Amazon name and logo with your own and label the site as a demo. A lookalike with a working sign-in form can be treated as impersonation and blocked by the host.
+The store name lives in `amazon-clone/src/app/brand.ts`. Keep the demo banner on any public deployment.
 
 To use Netlify, connect the repo. `netlify.toml` already sets the base directory, build command and publish directory, and Netlify detects Next.js on its own. After the first deploy, add the site's domain in Firebase Console → Authentication → Settings → Authorized domains, or Google sign-in and password-reset links will fail. Optionally set `GEOAPIFY_APIKEY` in the site's environment variables.
 

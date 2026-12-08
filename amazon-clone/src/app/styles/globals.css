@@ -5,17 +5,17 @@
 :root {
   --background: #ffffff;
   --foreground: #0f1111;
-  --darkBlue: #131921;
-  --navyBlue: #131a22;
-  --amazonBlue: #232f3e;
-  --amazonBlueLight: #37475a;
-  --amazonOrange: #ff9900;
-  --amazonButton: #FFD814;
-  --amazonButtonHover: #F7CA00;
+  --darkBlue: #0f2a2e;
+  --navyBlue: #0b2024;
+  --amazonBlue: #17454b;
+  --amazonBlueLight: #2b6269;
+  --amazonOrange: #14b8a6;
+  --amazonButton: #5eead4;
+  --amazonButtonHover: #2dd4bf;
   --amazonRed: #C40000; 
   --amazonGreen: #2b8538;
   --amazonGrey: #e0e0e0;
-  --amazonLink: #007185; 
+  --amazonLink: #0f766e; 
 }
 
 body {
@@ -40,18 +40,7 @@ body {
 
 .heading {
   font-size: 14px;
-  font-family: 'Amazon Ember';
-}
-
-@font-face {
-  font-family: 'Amazon Ember';
-  src: url('/fonts/Ember/Amazon-Ember-Medium.ttf') format('truetype');
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Amazon Ember Thin';
-  src: url('/fonts/Ember/AmazonEmber_Rg.ttf') format('truetype');
+  font-weight: 600;
 }
 
 @media (max-width: 768px) {

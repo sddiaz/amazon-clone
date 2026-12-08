@@ -99,7 +99,7 @@ export default function Orders() {
                     </div>
                     <Link
                       href={`/product/${item.productId}`}
-                      className="inline-block mt-2 text-xs bg-yellow-400 hover:bg-yellow-500 rounded-2xl px-3 py-1"
+                      className="inline-block mt-2 text-xs bg-[var(--amazonButton)] hover:bg-[var(--amazonButtonHover)] rounded-2xl px-3 py-1"
                     >
                       Buy it again
                     </Link>

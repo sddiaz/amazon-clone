@@ -1,10 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import AmazonLogo from "../../../public/amazon-logo-black.jpeg";
+import BrandLogo from "../components/Shared/BrandLogo";
 import GoogleButton from "../components/Isolated/GoogleSignInButton/GoogleButton";
 import Alert from "../components/Shared/Alert";
 import AmazonButton from "../components/Shared/AmazonButton";
@@ -88,7 +87,9 @@ export default function SignUp() {
   return (
     <div className="bg-white min-h-screen flex flex-col items-center select-none text-black font-ember text-[13px]">
       <Link href={"/"}>
-        <Image width={100} alt="Amazon Logo" src={AmazonLogo} />
+        <span className="block mt-4">
+          <BrandLogo />
+        </span>
       </Link>
       <div className="">
         <div className="border rounded-md mt-4 p-10 w-[350px]">

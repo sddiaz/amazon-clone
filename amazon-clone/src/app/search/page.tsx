@@ -1,9 +1,10 @@
+import { BRAND_NAME } from "../brand";
 import ProductGrid from "../components/Shared/ProductGrid";
 import HelperFunctions from "../services/Helpers";
 import { StoreService } from "../services/StoreService";
 import { ProductResponse } from "../types";
 
-export const metadata = { title: "Search - Amazon Clone" };
+export const metadata = { title: `Search - ${BRAND_NAME}` };
 
 export default async function SearchPage(props: {
   searchParams: Promise<{ q?: string; category?: string }>;

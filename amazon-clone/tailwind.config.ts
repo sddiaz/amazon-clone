@@ -9,8 +9,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        ember: ['"Amazon Ember"', 'sans-serif'],
-        emberThin: ['"Amazon Ember Thin"', 'sans-serif'],
+        ember: ['system-ui', '"Segoe UI"', 'Roboto', 'sans-serif'],
+        emberThin: ['system-ui', '"Segoe UI"', 'Roboto', 'sans-serif'],
       },
     },
   },

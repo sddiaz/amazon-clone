@@ -3,7 +3,7 @@ import React, { ReactNode } from "react";
 type ButtonType = "standard" | "outlined" | "close";
 
 const buttonStyles: Record<ButtonType, string> = {
-  standard: "bg-yellow-400 hover:bg-yellow-500 text-black",
+  standard: "bg-[var(--amazonButton)] hover:bg-[var(--amazonButtonHover)] text-black",
   outlined: "border border-black hover:border-gray-400 hover:bg-[#d4d4d4] text-black",
   close: "bg-gray-200 hover:bg-gray-300 text-gray-700",
 };

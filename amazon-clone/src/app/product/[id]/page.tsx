@@ -22,7 +22,7 @@ import Image from "next/image";
 import { useParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
-import Prime from "../../../../public/prime-logo.png";
+import FastShipping from "../../components/Shared/FastShipping";
 import { PageSpinner } from "@/app/components/Shared/Spinner";
 
 export default function Page() {
@@ -243,16 +243,7 @@ export default function Page() {
                         / mo (6 mos).
                       </div>
                     )}
-                    <span className="flex text-sm font-emberThin font-bold -ml-4">
-                      <Image
-                        src={Prime}
-                        height={10}
-                        width={75}
-                        alt="Prime Logo"
-                        className="-mr-2"
-                      />
-                      Two-Day
-                    </span>
+                    <FastShipping />
                     <span className="flex text-sm font-emberThin font-bold items-center">
                       <AmazonLink
                         href="https://www.linkedin.com/in/santiagoddiaz/"
@@ -315,16 +306,7 @@ export default function Page() {
                   </div>
 
                   <div className="space-y-2">
-                    <span className="flex text-sm font-emberThin font-bold -ml-4">
-                      <Image
-                        src={Prime}
-                        height={10}
-                        width={75}
-                        alt="Prime Logo"
-                        className="-mr-2"
-                      />
-                      Two-Day
-                    </span>
+                    <FastShipping />
 
                     <span className="flex text-sm font-emberThin font-bold items-center">
                       <AmazonLink

@@ -1,5 +1,6 @@
 "use client";
 
+import { BRAND_NAME } from "@/app/brand";
 import HelperFunctions from "@/app/services/Helpers";
 import { StoreService } from "@/app/services/StoreService";
 import { Department, Product } from "@/app/types";
@@ -237,7 +238,7 @@ export default function SearchBar() {
               }}
               onKeyDown={handleKeyDown}
               type="text"
-              placeholder="Search Amazon-Clone"
+              placeholder={`Search ${BRAND_NAME}`}
               className={`${
                 isSearching ? "relative z-50" : ""
               } amazon-focus focus:z-90 relative w-full min-w-0 h-full placeholder-gray-500 text-black text-sm pl-3 pr-4 font-normal`}
@@ -303,7 +304,7 @@ export default function SearchBar() {
           </div>
           <button
             id="searchButton"
-            className={`amazon-focus rounded-r-lg focus:z-10 relative ${isSearching ? "z-50" : ""} bg-orange-300 hover:bg-orange-400 h-[100%] w-[52px] md:w-[90px] shrink-0 flex justify-center items-center`}
+            className={`amazon-focus rounded-r-lg focus:z-10 relative ${isSearching ? "z-50" : ""} bg-teal-300 hover:bg-teal-400 h-[100%] w-[52px] md:w-[90px] shrink-0 flex justify-center items-center`}
             onClick={runSearch}
           >
             <div className="text-gray-600">

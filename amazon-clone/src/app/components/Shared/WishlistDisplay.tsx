@@ -1,6 +1,6 @@
 import { Product, RootState } from "@/app/types";
 import Image from "next/image";
-import Prime from "../../../../public/prime-logo.png";
+import FastShipping from "./FastShipping";
 import AmazonLink from "./AmazonLink";
 import Alert from "./Alert";
 import { Spinner } from "./Spinner";
@@ -116,16 +116,7 @@ export default function WishlistDisplay(props: WishlistDisplayProps) {
             {/* Price */}
             <div className="font-bold"> ${product.price.toFixed(2)}</div>
 
-            <span className="flex text-sm font-emberThin font-bold -ml-4">
-              <Image
-                src={Prime}
-                height={10}
-                width={75}
-                alt="Prime Logo"
-                className="-mr-2"
-              />
-              Two-Day
-            </span>
+            <FastShipping />
             <span className="flex text-sm font-emberThin font-bold items-center">
               <AmazonLink
                 href="https://www.linkedin.com/in/santiagoddiaz/"

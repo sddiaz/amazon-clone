@@ -91,7 +91,7 @@ export default function Popover(props: {
                       <AmazonLink
                         disabled
                         href=""
-                        text="Prime Membership"
+                        text="Membership"
                         defaultColor
                       />
                     </li>{" "}
@@ -104,7 +104,7 @@ export default function Popover(props: {
                       />
                     </li>{" "}
                     <li>
-                      <AmazonLink disabled href="" text="Kindle" defaultColor />
+                      <AmazonLink disabled href="" text="E-Books" defaultColor />
                     </li>{" "}
                     <li>
                       <AmazonLink
